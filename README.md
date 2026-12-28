@@ -1,5 +1,11 @@
 # DIY wind tunnel and grid-fin drag testing
 
+![Board: Arduino Uno](https://img.shields.io/badge/Board-Arduino_Uno-00979D)
+![Firmware: C++](https://img.shields.io/badge/Firmware-C%2B%2B-00599C)
+![CAD: Onshape](https://img.shields.io/badge/CAD-Onshape-1B5FAA)
+![ADC: HX711](https://img.shields.io/badge/ADC-HX711-E07800)
+![Analysis: Python](https://img.shields.io/badge/Analysis-Python-3776AB)
+
 I designed and built a three-section wind tunnel to measure drag on a 1:15-scale Falcon 9–style grid fin. Of the nine angles I tested at 7.5 m/s, **50° produced the highest mean drag at 0.179 N**.
 
 **Solo IB Physics project** · 3 weeks of fabrication · 1 week of calibration and testing
