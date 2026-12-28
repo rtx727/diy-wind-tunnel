@@ -24,8 +24,7 @@ I designed and built a three-section wind tunnel to measure drag on a 1:15-scale
 
 From **50° to 60°**, drag fell by 6% while the projected outline area fell by 17%. Because the area shrank faster than the force, the drag coefficient rose from **1.09 to 1.23**. The [experiment notes](docs/experiment.md) compare all nine angles with a porous-plate model.
 
-I also checked the rig with a plate, a cylinder and a ping-pong ball. Reviewing the [reference tests](docs/validation.md) revealed that the cylinder calculation used its radius in place of its diameter. Correcting the area put the result 53% below the reference. I would repeat that check and map airspeed across the test section before assigning an accuracy bound to the rig.
-
+I also checked the rig with a plate, a cylinder and a ping-pong ball. Reviewing the [reference tests](docs/validation.md) 
 ## Working with the data
 
 I started five fresh recordings at each angle with the fin locked in place. The [original workbooks](data/README.md) preserve 1,557 readings across those 45 recordings, with empty-bracket drag already subtracted. The [Python analysis](analysis/README.md) checks the 1,555 retained samples against the processed workbook and regenerates the plots and [nine-angle summary](data/grid-fin-results.csv). The [technical notes](docs/technical-errata.md) explain where the essay and spreadsheets differ.
