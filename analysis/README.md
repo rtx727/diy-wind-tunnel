@@ -1,5 +1,7 @@
 # Reproduce the results
 
+I processed the original experimental data in Microsoft Excel. I later used AI assistance to develop a supplementary Python script for this repository. It checks the calculations against the Excel workbooks, automates data processing and regenerates the figures.
+
 Use Python 3.10 or newer. From the repository root, run the following in a virtual environment.
 
 ```sh
