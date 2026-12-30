@@ -17,7 +17,7 @@ The [submitted essay](../research/physics-extended-essay.pdf) and [Excel records
 
 ## Apparatus and code
 
-The cylinder radius was 2.5 cm. Correcting the projected area halves its calculated coefficient from 1.136 to 0.568. The ±9% apparatus estimate in the essay is therefore unsupported by the full set of checks. The [validation review](validation.md) shows the calculation and both sphere references.
+The essay’s apparatus list labels the tube dimension as “R = 2.5 cm”. The 2.5 cm measurement was the **outside diameter**. The original workbook correctly uses 39.25 cm² for the side-on projected area. The [validation calculation](validation.md) gives a drag coefficient of 1.136, or 94.7% of the reference, consistent with Appendix I. This clarification leaves the grid-fin results unchanged.
 
 The original workbook contains two decimal places in grams for every entry. The [archived sketch](../firmware/README.md) prints one. The exact acquisition version remains unconfirmed.
 
