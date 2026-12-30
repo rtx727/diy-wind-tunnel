@@ -34,4 +34,4 @@ I checked the rig against [reference drag coefficients](docs/validation.md) for 
 
 ## Working with the data
 
-I started five fresh recordings at each angle with the fin locked in place. The [original workbooks](data/README.md) preserve 1,557 readings across those 45 recordings, with empty-bracket drag already subtracted. The [Python analysis](analysis/README.md) checks the 1,555 retained samples against the processed workbook and regenerates the plots and [nine-angle summary](data/grid-fin-results.csv). The [technical notes](docs/technical-errata.md) explain where the essay and spreadsheets differ.
+I started five fresh recordings at each angle with the fin locked in place. The [original workbooks](data/README.md) preserve 1,557 readings across those 45 recordings, with empty-bracket drag already subtracted. The [Python analysis](analysis/README.md) checks the 1,555 retained samples against the processed workbook and regenerates the plots and [nine-angle summary](data/grid-fin-results.csv). My [calculation notes](docs/technical-errata.md) cover the two unused readings, the spread between recordings and the reference values I used.

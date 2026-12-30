@@ -55,7 +55,7 @@ The fan is a price comparison for the borrowed 18-inch unit. A replacement fan m
 | [PLA filament, 1 kg spool](https://filaments.ca/collections/white-filament/products/econofil-1kg-pla-filament-natural-1-75mm) | 1 | 12.99 | 12.99 |
 | **Subtotal** | | | **61.76** |
 
-One load cell and one HX711 operate at a time. The second pair matches the backup quantity in the essay. The spool covers the two PLA fins and allows for reprints on an available printer. The example controller comes with a USB cable. The planned honeycomb was omitted from the build and the budget.
+I used one load cell and one HX711 at a time and kept a spare pair. The estimate includes both pairs. The spool covers the two PLA fins and allows for reprints on an available printer. The example controller comes with a USB cable. The planned honeycomb was omitted from the build and the budget.
 
 ## Measurement and calibration
 

@@ -27,7 +27,7 @@ flowchart LR
 | Green and white leads | HX711 E+ and E− | Bridge excitation |
 | Black and red leads | HX711 A− and A+ | Bridge signal |
 
-The lead colours above refer to this particular load cell, as recorded on page 9 of the [essay](../research/physics-extended-essay.pdf). During pre-run checks, I found that the HX711 and load-cell pins were connected incorrectly. I re-soldered them before testing.
+During pre-run checks, I found that I had wired the load cell to the wrong pins on the HX711. I re-soldered the connections using the pin assignments above. The wire colours are specific to my load cell and can vary between sensors.
 
 ## Calibration and fixture drag
 

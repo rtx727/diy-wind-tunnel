@@ -4,7 +4,9 @@ I recorded the Arduino IDE Serial Monitor output in Excel and subtracted the emp
 
 ## Which sketch is here?
 
-The [archived sketch](Scale_code/Scale_code.ino) documents the HX711 interface and calibration. It prints grams to **one decimal place** and includes tare and unit buttons. The [essay](../research/physics-extended-essay.pdf) describes a simplified version with the controls removed. The exact revision that produced the two-decimal readings remains unconfirmed. To reproduce the published calculations, start with the [recorded readings](../analysis/README.md).
+The [sketch I saved](Scale_code/Scale_code.ino) reads the HX711 and calibrates the load cell. It prints grams to **one decimal place** and supports buttons for tare and unit selection. I also made a simpler version without those controls.
+
+I can’t confirm which revision produced the two-decimal readings I logged. To [reproduce the calculations](../analysis/README.md), start with the saved Excel files.
 
 ## Running the archived sketch
 

@@ -1,24 +1,31 @@
-# Technical notes on the original experiment
+# Calculation notes and corrections
 
-The [submitted essay](../research/physics-extended-essay.pdf) and [Excel records](../data/README.md) preserve the original work. This review explains which values the repository uses and where the records differ.
+I tested the fin at **0°, 5°, 10°, 15°, 20°, 30°, 40°, 50° and 60°**. I originally wrote 0°–30° in the introduction. The [results](experiment.md) include all nine angles.
 
-## Data and calculations
+## From 1,557 readings to 1,555 force values
 
-| Location | Finding | Treatment in this repository |
-| --- | --- | --- |
-| Essay p. 4 | The introduction gives a 0°–30° range. | The research question, procedure and data cover 0°–60° at nine settings. |
-| Original gram readings | I removed the empty-bracket contribution before saving these readings. The separate baseline is unavailable. | “Raw” means the earliest saved data. The conversion applies no second correction. |
-| Raw workbook, E121 and E122 | Two extra readings appear at the end of the fifth 20° trial. | Both are retained in the raw CSV with an inclusion flag of 0, following the processed workbook. |
-| Intermediate workbook | Its name ends in `_kg`. The numeric values match the magnitudes of the signed gram readings. | The [script](../analysis/plot_results.py) verifies the values in grams before converting to newtons. |
-| Essay p. 18 and processed sheet H3–H11 | The essay describes 0.0017 N as an average uncertainty. | The mean trial half-range is 0.000983 N. The maximum is 0.001686 N at 50°. |
-| Processed sheet K3–K11 and N3–N11 | Each coefficient uncertainty formula uses H10, the largest force half-range. | The same force term appears at every angle. The repeatability plot instead shows the observed span at each setting. |
-| Essay p. 11 and processed sheet C14 | The text gives a mean aerodynamic chord of 17.6 mm. The formula uses 18 mm. | The stated inputs give Reynolds numbers of approximately 8,626 and 8,822, respectively. This difference does not enter the drag coefficient calculation. |
-| Essay pp. 17–20 and processed sheet V3–V11 | The percentage difference uses the prediction as its denominator. | The measured coefficients are about 8–44% below the predictions, rounded to whole percentages. |
+I subtracted the drag on the empty bracket before saving the gram readings. Those corrected readings are the earliest data I kept. I didn’t save the baseline separately, so the [analysis script](../analysis/plot_results.py) starts with the saved values and applies no further offset.
 
-## Apparatus and code
+Two readings at the end of my fifth recording at 20° have no matching force values in the processed sheet. I kept both in the [raw CSV](../data/raw/readings.csv) with `included=0`. They’re in cells E121 and E122 of the [original workbook](../data/Wind%20tunnel%20data.xlsx). I don’t have a record of why they were left out.
 
-The essay’s apparatus list labels the tube dimension as “R = 2.5 cm”. The 2.5 cm measurement was the **outside diameter**. The original workbook correctly uses 39.25 cm² for the side-on projected area. The [validation calculation](validation.md) gives a drag coefficient of 1.136, or 94.7% of the reference, consistent with Appendix I. This clarification leaves the grid-fin results unchanged.
+Despite the `_kg` suffix, the [intermediate workbook](../data/Wind%20tunnel%20data_kg.xlsx) contains magnitudes in **grams**. The script checks all 1,557 magnitudes against the signed readings before converting the 1,555 retained samples to newtons.
 
-The original workbook contains two decimal places in grams for every entry. The [archived sketch](../firmware/README.md) prints one. The exact acquisition version remains unconfirmed.
+## How much the readings varied
 
-The test recorded a variation of about ±0.1 m/s and used a manually set angle. The rig had no inlet honeycomb. The available measurements do not establish free-stream turbulence intensity or uniformity across the entire test section.
+At each angle, I took half the difference between the highest and lowest of the five recording means. I originally called **0.0017 N** the average half-range. It was the rounded **maximum**, 0.001686 N at 50°. The average across all nine angles was **0.000983 N**.
+
+In the [processed workbook](../data/GF%20Wind%20tunnel%20processed.xlsx), H3–H11 hold the individual half-ranges. I used the largest one (H10) as the force uncertainty at every angle in K3–K11 and N3–N11. The [repeatability plot](../assets/results/repeatability.png) shows the full spread I observed at each angle.
+
+## Reference values
+
+- **Cylinder diameter.** I labelled the tube dimension “R = 2.5 cm” in my original parts list. The **outside diameter was 2.5 cm**. Multiplying by the 15.7 cm length gives a side-on area of 39.25 cm². My [cylinder check](validation.md) gave a drag coefficient of 1.136, or **94.7%** of the 1.20 reference. This check was separate from the grid-fin calculations.
+- **Fin chord.** The mean aerodynamic chord was 17.6 mm, which gives a Reynolds number of about 8,626. I used 18 mm in cell C14 and obtained about 8,822. The drag coefficient calculation uses projected area and does not depend on chord length.
+- **Model comparison.** I divided the difference between predicted and measured coefficients by the prediction (V3–V11). The measured values fell about 8–44% below the predictions across the nine angles.
+
+## Limits of the setup
+
+I logged grams to two decimal places. The [sketch I saved](../firmware/README.md) prints one decimal place, and I can’t confirm which revision I used during testing.
+
+I set the fin angle by hand and ran the tunnel without the inlet honeycomb. I saw airspeed vary by about ±0.1 m/s during testing. I didn’t measure turbulence intensity or map the velocity across the entire test section.
+
+[Original workbooks](../data/README.md) · [Physics Extended Essay (PDF)](../research/physics-extended-essay.pdf)

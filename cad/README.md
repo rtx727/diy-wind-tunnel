@@ -19,11 +19,11 @@ The STEP AP242 file contains the two bodies from Part Studio 1. The views here w
 | Overall length | 2,450 mm | CAD envelope, excluding fan |
 | Inlet mouth | 500 × 500 mm outside | CAD envelope |
 | Inlet length | 600 mm | Profile coordinate range |
-| Test section | 600 × 200 × 200 mm | Built dimensions confirmed in the essay |
+| Test section | 600 × 200 × 200 mm | As built (length × width × height) |
 | Diffuser length | 1,250 mm | CAD model |
 
 The [inlet design notes](../docs/mechanical-design.md) explain how the spreadsheet coordinates relate to the wooden ribs. The fan, instrumentation and printed fin appear in the [build photos](../docs/build.md).
 
 ## Test specimen
 
-The tunnel and the test specimen have different design histories. The fin starts from [Jacob Blomdahl’s Falcon 9 grid-fin model](https://grabcad.com/library/spacex-falcon-9-grid-fin-1). I adapted its scale for the experiment, printed it in PLA and used Onshape to measure its projected areas. The essay gives the model dimensions in Figure 3 and describes the print on page 6.
+I scaled [Jacob Blomdahl’s Falcon 9 grid-fin model](https://grabcad.com/library/spacex-falcon-9-grid-fin-1) to 1:15 and printed it vertically in PLA on a MakerBot Sketch. The fin measured 100 mm high by 73.3 mm wide with 1.2 mm walls. For [each of the nine test angles](../docs/experiment.md), I used Onshape to measure the projected area of the whole outline and the area of the solid material inside it.

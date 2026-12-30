@@ -1,10 +1,10 @@
 # Grid-fin drag testing
 
-I tested a printed 1:15-scale grid fin at nine settings. The experiment defines **0°** as the position with the grid face perpendicular to the incoming flow. I used 5° steps up to 20° to capture the early changes in the visible openings, then 10° steps to 60°. I set each angle with a locator (±0.5°) and locked it with a screw. After starting the fan, I waited 30 seconds for the flow to settle and recorded readings with the window closed.
+I tested a printed 1:15-scale grid fin at nine settings. At **0°**, the grid face was perpendicular to the incoming flow. I used 5° steps up to 20° to capture the early changes in the visible openings, then 10° steps to 60°. At each setting I used an angle locator (±0.5°) and tightened a screw to lock the fin in place. After starting the fan, I waited 30 seconds for the flow to settle and recorded readings with the window closed.
 
 At each angle I started five fresh Serial Monitor recordings with the fin locked in place. Each “Trial” column in the workbook represents one recording. I left the fan and Arduino running between recordings and adjusted the angle before the next set. The [analysis](../analysis/README.md) reproduces 33–36 retained readings per recording.
 
-The setup used a nominal speed of 7.5 m/s and an estimated air density of 1.188 kg/m³. The resulting dynamic pressure was 33.41 Pa. The workbook uses an 18 mm chord, giving a Reynolds number of about 8,800. The [technical notes](technical-errata.md) compare this with the chord in the essay.
+At a nominal airspeed of 7.5 m/s and an estimated air density of 1.188 kg/m³, the dynamic pressure was 33.41 Pa. Using an [18 mm chord](technical-errata.md) gave a Reynolds number of about 8,800.
 
 ## From the sensor to force
 
@@ -36,4 +36,4 @@ The Steiros–Hultmark model predicted a higher gross-area coefficient at all ni
 
 Each dot represents one trial mean, offset slightly along the horizontal axis for visibility. Bars span the five trial means at each angle. Their half-ranges averaged **0.98 mN** and reached **1.69 mN** at 50°. This spread measures short-term variation with the same setup. It cannot tell us how much the result would change after remounting the fin, resetting the angle or recalibrating the load cell.
 
-[Validation checks](validation.md) · [Data](../data/README.md) · [Technical corrections](technical-errata.md) · [Original essay](../research/physics-extended-essay.pdf)
+[Validation checks](validation.md) · [Data](../data/README.md) · [Technical corrections](technical-errata.md) · [Physics Extended Essay (PDF)](../research/physics-extended-essay.pdf)
